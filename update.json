@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.5",
-  "name": "e-tabungan v1.2.5",
-  "published_at": "2026-12-01T07:27:53Z",
-  "body": "v1.2.5 — Updater pakai update.json cadangan bila API GitHub kena rate limit; tabel 10/25/50 + sort per kolom; nasabah umum: GTK ditarik dari mirror SSO, CRUD warga lengkap (ubah + aktifkan kembali), nasabah umum didorong ke mirror SSO. Buat/tutup periode tetap lewat web.\n\nSesudah update: jalankan mirror:sync-sso (tarik GTK) lalu mirror:sync (dorong nasabah) di laptop.",
+  "tag": "v1.2.6",
+  "name": "e-tabungan v1.2.6",
+  "published_at": "2026-12-01T23:29:55Z",
+  "body": "v1.2.6 — Sinkron 2 arah tabungan (Padu titip ke SSO saat laptop mati, laptop tarik lewat mirror:tarik-kiriman); perbaikan unduh updater (User-Agent browser, HTTP 400); NISN sementara 999 untuk siswa tanpa NISN.\n\nSesudah update: jalankan mirror:tarik-kiriman (atau tekan Sinkron) di laptop untuk menarik kiriman yang tertunda dari SSO.",
   "asset": {
-    "name": "e-tabungan-v1.2.5.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.5/e-tabungan-v1.2.5.zip",
-    "size": 10199703
+    "name": "e-tabungan-v1.2.6.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.6/e-tabungan-v1.2.6.zip",
+    "size": 10216575
   }
 }
