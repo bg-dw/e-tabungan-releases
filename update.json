@@ -1,0 +1,11 @@
+{
+  "tag": "v1.2.4",
+  "name": "e-tabungan v1.2.4",
+  "published_at": "2026-12-01T03:59:46Z",
+  "body": "v1.2.4 — Updater jalan di latar belakang + pengunduh tahan banting\n\n- Updater jalan di latar belakang sehingga progres unduh/pasang terlihat\n- Pengunduh lebih tahan banting; pesan galat menampilkan cuplikan jawaban server\n\nPaket berisi kode + vendor + aset hasil build; pasang lewat menu Pembaruan di aplikasi.",
+  "asset": {
+    "name": "e-tabungan-v1.2.4.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.4/e-tabungan-v1.2.4.zip",
+    "size": 10190557
+  }
+}
