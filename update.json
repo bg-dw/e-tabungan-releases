@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.4",
-  "name": "e-tabungan v1.2.4",
-  "published_at": "2026-12-01T03:59:46Z",
-  "body": "v1.2.4 — Updater jalan di latar belakang + pengunduh tahan banting\n\n- Updater jalan di latar belakang sehingga progres unduh/pasang terlihat\n- Pengunduh lebih tahan banting; pesan galat menampilkan cuplikan jawaban server\n\nPaket berisi kode + vendor + aset hasil build; pasang lewat menu Pembaruan di aplikasi.",
+  "tag": "v1.2.5",
+  "name": "e-tabungan v1.2.5",
+  "published_at": "2026-12-01T07:27:53Z",
+  "body": "v1.2.5 — Updater pakai update.json cadangan bila API GitHub kena rate limit; tabel 10/25/50 + sort per kolom; nasabah umum: GTK ditarik dari mirror SSO, CRUD warga lengkap (ubah + aktifkan kembali), nasabah umum didorong ke mirror SSO. Buat/tutup periode tetap lewat web.\n\nSesudah update: jalankan mirror:sync-sso (tarik GTK) lalu mirror:sync (dorong nasabah) di laptop.",
   "asset": {
-    "name": "e-tabungan-v1.2.4.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.4/e-tabungan-v1.2.4.zip",
-    "size": 10190557
+    "name": "e-tabungan-v1.2.5.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.5/e-tabungan-v1.2.5.zip",
+    "size": 10199703
   }
 }
