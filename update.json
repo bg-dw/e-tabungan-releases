@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.6",
-  "name": "e-tabungan v1.2.6",
-  "published_at": "2026-12-01T23:29:55Z",
-  "body": "v1.2.6 — Sinkron 2 arah tabungan (Padu titip ke SSO saat laptop mati, laptop tarik lewat mirror:tarik-kiriman); perbaikan unduh updater (User-Agent browser, HTTP 400); NISN sementara 999 untuk siswa tanpa NISN.\n\nSesudah update: jalankan mirror:tarik-kiriman (atau tekan Sinkron) di laptop untuk menarik kiriman yang tertunda dari SSO.",
+  "tag": "v1.2.7",
+  "name": "e-tabungan v1.2.7",
+  "published_at": "2026-12-02T05:38:27Z",
+  "body": "v1.2.7 — JIT akun SSO otomatis + menu Pengguna\n\nIsi rilis:\n- JIT akun SSO otomatis: login SSO (web) dan panggilan API pertama kini membuat + menautkan akun lokal otomatis saat pertama dipakai (pola e-arsip), supaya sinkron Padu tidak lagi gagal tulis karena akun belum tertaut (HTTP 500). Peran dari Akses App SSO (kepsek/plt -> kepala_sekolah, is_admin -> admin); akun tanpa peran tetap ditolak, akun nonaktif tetap ditolak.\n- Menu Pengguna (admin): daftar akun lokal (nama, username, peran, status aktif/nonaktif, SSO id tertaut, penanda Otomatis/JIT vs Bawaan) + aksi Nonaktifkan/Aktifkan per baris, dicatat di log aktivitas. Pengaman: tidak bisa menonaktifkan diri sendiri dan admin aktif terakhir.\n- Perbaikan lain yang ikut: pasang otomatis sesudah unduh di halaman Pembaruan, kartu aksi Sinkron dipindah ke paling bawah halaman Sinkron, bendahara boleh membaca kemajuan sinkron, progress bar + rincian live di halaman Sinkron.\n\nSesudah update: akun SSO yang belum tertaut (mis. Ayah, 'budi') akan tertaut otomatis pada sinkron Padu berikutnya; tidak perlu skrip tautkan sekali-pakai.\n",
   "asset": {
-    "name": "e-tabungan-v1.2.6.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.6/e-tabungan-v1.2.6.zip",
-    "size": 10216575
+    "name": "e-tabungan-v1.2.7.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.7/e-tabungan-v1.2.7.zip",
+    "size": 10228434
   }
 }
