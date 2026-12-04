@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.8",
-  "name": "e-tabungan v1.2.8",
-  "published_at": "2026-12-04T01:17:04Z",
-  "body": "v1.2.8 — Periode dari SSO, hapus akun lokal, ikon menu kanonik\n\nIsi rilis:\n- Periode terpusat dari SSO: periode ditarik dari SSO saat sinkron; halaman Periode di web jadi hanya-baca (daftar riwayat + Saldo Awal per periode tetap tampil).\n- Hilangkan semua aksi periode: rute tulis periode (baru/simpan/aktifkan/tutup), method tulis TabunganService, dan konstanta log periode dihapus. Periode hanya dikelola di SSO.\n- Hapus semua akun lokal: SSO jadi satu-satunya sumber akun. Login SSO pertama membuat ulang akun lokal otomatis (JIT) dengan peran dari Akses App SSO. Menu Pengguna tetap daftar + Nonaktifkan/Aktifkan, tanpa tombol tambah/hapus.\n- Ikon menu disamakan antar web app (kanonik 3 Des 2026): Periode kalender, Sinkron arrow-path, Pembaruan arrow-down-tray, Log jam, Pengguna users.\n- Hapus sisa ajakan tambah/aktifkan periode: tautan \"Buat dan aktifkan periode\" di Dashboard diganti arahan tarik lewat Sinkron; pesan galat saat tidak ada periode aktif juga diarahkan ke Sinkron.\n\nSesudah update:\n- Semua akun lokal lama terhapus saat migrasi jalan; data operasional (transaksi, nasabah/warga, pengajuan, log) tetap utuh. Login pertama sesudah update harus lewat SSO (pastikan SSO terjangkau), dan peran akun diambil dari Akses App SSO — pastikan peran akun sudah benar di sana sebelum update.\n- Bila laptop masih v1.2.5, updater lama gagal unduh (HTTP 400); pasang manual sekali: unduh zip ini lewat browser ke storage\\app\\updates\\ lalu Pasang di halaman Pembaruan.",
+  "tag": "v1.2.9",
+  "name": "e-tabungan v1.2.9",
+  "published_at": "2026-12-04T09:23:13Z",
+  "body": "v1.2.9 — Susun ulang menu Admin, hapus halaman Akun\n\nIsi rilis:\n- Susun ulang menu Admin: Periode, Pengguna, Sinkron, Pembaruan, Log Aktivitas.\n- Hapus halaman Akun: route + controller + tampilan Akun dihapus; form ganti username/password lokal dan pemaksaan ganti password lokal ikut dihapus. Chip profil di sidebar jadi penampil nama/email saja seperti e-arsip. Profil diubah dari SSO.\n\nSesudah update:\n- Login wajib lewat SSO (pastikan SSO terjangkau) dan peran diambil dari Akses App SSO — pastikan peran akun sudah benar di sana sebelum update.\n- Bila laptop masih v1.2.5, updater lama gagal unduh (HTTP 400); pasang manual sekali: unduh zip ini lewat browser ke storage\\app\\updates\\ lalu Pasang di halaman Pembaruan.",
   "asset": {
-    "name": "e-tabungan-v1.2.8.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.8/e-tabungan-v1.2.8.zip",
-    "size": 10231328
+    "name": "e-tabungan-v1.2.9.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.9/e-tabungan-v1.2.9.zip",
+    "size": 10230990
   }
 }
