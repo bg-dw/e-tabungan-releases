@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.7",
-  "name": "e-tabungan v1.2.7",
-  "published_at": "2026-12-02T05:38:27Z",
-  "body": "v1.2.7 — JIT akun SSO otomatis + menu Pengguna\n\nIsi rilis:\n- JIT akun SSO otomatis: login SSO (web) dan panggilan API pertama kini membuat + menautkan akun lokal otomatis saat pertama dipakai (pola e-arsip), supaya sinkron Padu tidak lagi gagal tulis karena akun belum tertaut (HTTP 500). Peran dari Akses App SSO (kepsek/plt -> kepala_sekolah, is_admin -> admin); akun tanpa peran tetap ditolak, akun nonaktif tetap ditolak.\n- Menu Pengguna (admin): daftar akun lokal (nama, username, peran, status aktif/nonaktif, SSO id tertaut, penanda Otomatis/JIT vs Bawaan) + aksi Nonaktifkan/Aktifkan per baris, dicatat di log aktivitas. Pengaman: tidak bisa menonaktifkan diri sendiri dan admin aktif terakhir.\n- Perbaikan lain yang ikut: pasang otomatis sesudah unduh di halaman Pembaruan, kartu aksi Sinkron dipindah ke paling bawah halaman Sinkron, bendahara boleh membaca kemajuan sinkron, progress bar + rincian live di halaman Sinkron.\n\nSesudah update: akun SSO yang belum tertaut (mis. Ayah, 'budi') akan tertaut otomatis pada sinkron Padu berikutnya; tidak perlu skrip tautkan sekali-pakai.\n",
+  "tag": "v1.2.8",
+  "name": "e-tabungan v1.2.8",
+  "published_at": "2026-12-04T01:17:04Z",
+  "body": "v1.2.8 — Periode dari SSO, hapus akun lokal, ikon menu kanonik\n\nIsi rilis:\n- Periode terpusat dari SSO: periode ditarik dari SSO saat sinkron; halaman Periode di web jadi hanya-baca (daftar riwayat + Saldo Awal per periode tetap tampil).\n- Hilangkan semua aksi periode: rute tulis periode (baru/simpan/aktifkan/tutup), method tulis TabunganService, dan konstanta log periode dihapus. Periode hanya dikelola di SSO.\n- Hapus semua akun lokal: SSO jadi satu-satunya sumber akun. Login SSO pertama membuat ulang akun lokal otomatis (JIT) dengan peran dari Akses App SSO. Menu Pengguna tetap daftar + Nonaktifkan/Aktifkan, tanpa tombol tambah/hapus.\n- Ikon menu disamakan antar web app (kanonik 3 Des 2026): Periode kalender, Sinkron arrow-path, Pembaruan arrow-down-tray, Log jam, Pengguna users.\n- Hapus sisa ajakan tambah/aktifkan periode: tautan \"Buat dan aktifkan periode\" di Dashboard diganti arahan tarik lewat Sinkron; pesan galat saat tidak ada periode aktif juga diarahkan ke Sinkron.\n\nSesudah update:\n- Semua akun lokal lama terhapus saat migrasi jalan; data operasional (transaksi, nasabah/warga, pengajuan, log) tetap utuh. Login pertama sesudah update harus lewat SSO (pastikan SSO terjangkau), dan peran akun diambil dari Akses App SSO — pastikan peran akun sudah benar di sana sebelum update.\n- Bila laptop masih v1.2.5, updater lama gagal unduh (HTTP 400); pasang manual sekali: unduh zip ini lewat browser ke storage\\app\\updates\\ lalu Pasang di halaman Pembaruan.",
   "asset": {
-    "name": "e-tabungan-v1.2.7.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.7/e-tabungan-v1.2.7.zip",
-    "size": 10228434
+    "name": "e-tabungan-v1.2.8.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.8/e-tabungan-v1.2.8.zip",
+    "size": 10231328
   }
 }
