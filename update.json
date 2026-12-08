@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.10",
-  "name": "e-tabungan v1.2.10",
-  "published_at": "2026-12-04T10:56:54Z",
-  "body": "v1.2.10 — Perbaikan progress pemasangan update\n\nIsi rilis:\n- Perbaikan progress pemasangan update: status berjalan ditulis sinkron saat peluncuran operasi, polling dilanjutkan otomatis sesudah halaman dimuat ulang di tengah operasi, dan hasil pemasangan tampil di tempat tanpa refresh manual (kartu Versi Terpasang + riwayat diperbarui lewat endpoint ringkasan).\n- Sebelumnya, polling pertama sesudah klik Pasang membaca status.json lama (selesai dari operasi sebelumnya), halaman memuat ulang kurang dari satu detik padahal pemasangan baru mulai, dan sesudah reload tidak ada polling lagi — progress bar tidak terlihat dan pengguna harus me-refresh manual baru terlihat terpasang.\n\nCatatan: pemasangan v1.2.10 ini sendiri masih jalan di bawah kode lama v1.2.9, jadi progress bar bisa bertingkah sekali lagi saat memasangnya; perbaikannya baru terbukti penuh pada pembaruan berikutnya.",
+  "tag": "v1.2.11",
+  "name": "e-tabungan v1.2.11",
+  "published_at": "2026-12-08T07:08:22Z",
+  "body": "v1.2.11 — Kelas siswa dari rombel SSO + tarik hari libur & hari aktif\n\nIsi rilis:\n- Kelas siswa kini diambil dari rombel SSO (GET /api/master/rombel), bukan lagi dari e-presensi. Sebelumnya kelas dihitung lewat baris absensi di periode aktif, sehingga siswa yang belum pernah absen tidak punya kelas dan kolom kelas tampil kosong. Sekarang tiap siswa dipetakan dari anggota rombel ke tingkat rombelnya.\n- Siswa tanpa NISN tetap terpetakan: bila anggota rombel tidak membawa NISN, pencocokan memakai sso_id. NISN sementara 999 tidak pernah dipakai mencocokkan.\n- Tarik hari libur dan hari aktif periode presensi dari SSO saat sinkron, tampil hanya-baca di halaman Periode.\n\nCatatan: perbaikan kelas untuk siswa tanpa NISN baru bekerja sesudah SSO yang membawa sso_id di anggota rombel tayang di Railway. SSO baru tetap kompatibel dengan e-tabungan lama.\n\nRef: 2e39ab86797fb463d027a16896e4219cb54d3361",
   "asset": {
-    "name": "e-tabungan-v1.2.10.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.10/e-tabungan-v1.2.10.zip",
-    "size": 10234171
+    "name": "e-tabungan-v1.2.11.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.11/e-tabungan-v1.2.11.zip",
+    "size": 10241162
   }
 }
