@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.12",
-  "name": "e-tabungan v1.2.12",
-  "published_at": "2026-12-10T03:27:58Z",
-  "body": "v1.2.12 — Seragamkan tabel siswa ke tbl_siswa + terima user_type gtk (Tahap 1)\n\nIsi rilis:\n- Nama tabel siswa diseragamkan dari `siswas` menjadi `tbl_siswa`, seperti SSO (tbl_gtk / tbl_siswa). Rename murni: kolom, isi, dan FK tidak berubah. Migrasi `2026_12_10_000001_rename_siswas_ke_tbl_siswa` berjalan saat pasang (php artisan migrate).\n- GTK Tahap 1 (peralihan): MirrorSync kini menerima `user_type` `gtk` berdampingan dengan `tendik` saat sinkron GTK ke nasabah umum. SSO saat ini masih mengirim `tendik`; pembalikan SSO ke `gtk` adalah Tahap 2 dan BUKAN bagian rilis ini. Kedua nilai diterima sama, jadi rilis ini aman dipasang sebelum maupun sesudah Tahap 2.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu jalankan migrasi (updater menjalankan migrate sesudah pasang; bila pasang manual, jalankan `php artisan migrate --force`).\n\nRef: 56c93c9e39210a5ecc1d3423e2395ff0746a6fcb",
+  "tag": "v1.2.13",
+  "name": "e-tabungan v1.2.13",
+  "published_at": "2026-12-10T14:25:18Z",
+  "body": "v1.2.13 — cariNasabah kenal sso:/gtk: + MirrorPush kirim sso: dan periode_id SSO + GTK Tahap 3\n\nIsi rilis:\n- `cariNasabah` kini menerima `nasabah_key` format `sso:{user_id}` untuk siswa dan `gtk:{user_id}` untuk GTK, di samping NISN lama dan `W-{id}` warga. Kiriman dengan kunci `sso:`/`gtk:` yang tidak ditemukan ditolak dengan pesan yang menyebut kuncinya. NISN lama tetap diterima di semua jalur.\n- MirrorPush kini mengirim `nasabah_key` siswa sebagai `sso:{sso_id}` (bila ada) dan `periode_id` sebagai id periode SSO (`sso_id`), bukan id lokal laptop — cocok dengan cermin SSO yang kini berisi id periode SSO. Siswa tanpa `sso_id` tetap dikirim dengan NISN; transaksi di periode lokal lama tanpa `sso_id` dilewati + dicatat peringatan.\n- GTK Tahap 3: `user_type` `tendik` tidak lagi diterima sebagai jenis akun — hanya `gtk` (SSO sudah membalik ke `gtk` di Tahap 2). Kunci cermin `tendik` (endpoint/payload sinkron) tidak berubah.\n\nCatatan: pasang lewat Pembaruan seperti biasa. Tidak ada migrasi baru di rilis ini.\n\nRef: b8bf7449a5408c1ec124d35a1baf572ef2786eb3",
   "asset": {
-    "name": "e-tabungan-v1.2.12.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.12/e-tabungan-v1.2.12.zip",
-    "size": 10244052
+    "name": "e-tabungan-v1.2.13.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.13/e-tabungan-v1.2.13.zip",
+    "size": 10245072
   }
 }
