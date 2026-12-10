@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.11",
-  "name": "e-tabungan v1.2.11",
-  "published_at": "2026-12-08T07:08:22Z",
-  "body": "v1.2.11 — Kelas siswa dari rombel SSO + tarik hari libur & hari aktif\n\nIsi rilis:\n- Kelas siswa kini diambil dari rombel SSO (GET /api/master/rombel), bukan lagi dari e-presensi. Sebelumnya kelas dihitung lewat baris absensi di periode aktif, sehingga siswa yang belum pernah absen tidak punya kelas dan kolom kelas tampil kosong. Sekarang tiap siswa dipetakan dari anggota rombel ke tingkat rombelnya.\n- Siswa tanpa NISN tetap terpetakan: bila anggota rombel tidak membawa NISN, pencocokan memakai sso_id. NISN sementara 999 tidak pernah dipakai mencocokkan.\n- Tarik hari libur dan hari aktif periode presensi dari SSO saat sinkron, tampil hanya-baca di halaman Periode.\n\nCatatan: perbaikan kelas untuk siswa tanpa NISN baru bekerja sesudah SSO yang membawa sso_id di anggota rombel tayang di Railway. SSO baru tetap kompatibel dengan e-tabungan lama.\n\nRef: 2e39ab86797fb463d027a16896e4219cb54d3361",
+  "tag": "v1.2.12",
+  "name": "e-tabungan v1.2.12",
+  "published_at": "2026-12-10T03:27:58Z",
+  "body": "v1.2.12 — Seragamkan tabel siswa ke tbl_siswa + terima user_type gtk (Tahap 1)\n\nIsi rilis:\n- Nama tabel siswa diseragamkan dari `siswas` menjadi `tbl_siswa`, seperti SSO (tbl_gtk / tbl_siswa). Rename murni: kolom, isi, dan FK tidak berubah. Migrasi `2026_12_10_000001_rename_siswas_ke_tbl_siswa` berjalan saat pasang (php artisan migrate).\n- GTK Tahap 1 (peralihan): MirrorSync kini menerima `user_type` `gtk` berdampingan dengan `tendik` saat sinkron GTK ke nasabah umum. SSO saat ini masih mengirim `tendik`; pembalikan SSO ke `gtk` adalah Tahap 2 dan BUKAN bagian rilis ini. Kedua nilai diterima sama, jadi rilis ini aman dipasang sebelum maupun sesudah Tahap 2.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu jalankan migrasi (updater menjalankan migrate sesudah pasang; bila pasang manual, jalankan `php artisan migrate --force`).\n\nRef: 56c93c9e39210a5ecc1d3423e2395ff0746a6fcb",
   "asset": {
-    "name": "e-tabungan-v1.2.11.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.11/e-tabungan-v1.2.11.zip",
-    "size": 10241162
+    "name": "e-tabungan-v1.2.12.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.12/e-tabungan-v1.2.12.zip",
+    "size": 10244052
   }
 }
