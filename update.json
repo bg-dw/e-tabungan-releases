@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.13",
-  "name": "e-tabungan v1.2.13",
-  "published_at": "2026-12-10T14:25:18Z",
-  "body": "v1.2.13 — cariNasabah kenal sso:/gtk: + MirrorPush kirim sso: dan periode_id SSO + GTK Tahap 3\n\nIsi rilis:\n- `cariNasabah` kini menerima `nasabah_key` format `sso:{user_id}` untuk siswa dan `gtk:{user_id}` untuk GTK, di samping NISN lama dan `W-{id}` warga. Kiriman dengan kunci `sso:`/`gtk:` yang tidak ditemukan ditolak dengan pesan yang menyebut kuncinya. NISN lama tetap diterima di semua jalur.\n- MirrorPush kini mengirim `nasabah_key` siswa sebagai `sso:{sso_id}` (bila ada) dan `periode_id` sebagai id periode SSO (`sso_id`), bukan id lokal laptop — cocok dengan cermin SSO yang kini berisi id periode SSO. Siswa tanpa `sso_id` tetap dikirim dengan NISN; transaksi di periode lokal lama tanpa `sso_id` dilewati + dicatat peringatan.\n- GTK Tahap 3: `user_type` `tendik` tidak lagi diterima sebagai jenis akun — hanya `gtk` (SSO sudah membalik ke `gtk` di Tahap 2). Kunci cermin `tendik` (endpoint/payload sinkron) tidak berubah.\n\nCatatan: pasang lewat Pembaruan seperti biasa. Tidak ada migrasi baru di rilis ini.\n\nRef: b8bf7449a5408c1ec124d35a1baf572ef2786eb3",
+  "tag": "v1.2.14",
+  "name": "e-tabungan v1.2.14",
+  "published_at": "2026-12-17T07:43:37Z",
+  "body": "e-tabungan v1.2.14\n\nIsi rilis:\n- Tombol Pembaruan: nonaktif berteks \"Mengunduh paket\u2026\" selama mengunduh (tidak bisa diklik ulang); unduhan gagal tombol aktif lagi untuk unduh ulang; selama memasang teks tombol \"Memperbaharui website\u2026\"; pembaruan berhasil terpasang tombol dihilangkan.\n- Retensi cadangan update: sesudah pembaruan berhasil hanya 2 cadangan terakhir yang disimpan, yang lebih lama dihapus.\n- Jarak antar card konsisten 16px di semua menu (sebelumnya beberapa card menempel).\n- Perbaikan skrip daftarkan-penjadwal.ps1 (RepetitionDuration yang ditolak Task Scheduler dibuang).\n- Dokumen pindah tangan.\n\nCatatan: pasang lewat Pembaruan seperti biasa. Tidak ada migrasi baru di rilis ini. Perilaku tombol baru terlihat pada pembaruan berikutnya.\n\nRef: 5b65a1730843e19965ceb4487d1e43817f4b2ce6\n",
   "asset": {
-    "name": "e-tabungan-v1.2.13.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.13/e-tabungan-v1.2.13.zip",
-    "size": 10245072
+    "name": "e-tabungan-v1.2.14.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.14/e-tabungan-v1.2.14.zip",
+    "size": 9868873
   }
 }
