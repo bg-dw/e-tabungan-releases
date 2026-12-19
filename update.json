@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.15",
-  "name": "e-tabungan v1.2.15",
-  "published_at": "2026-12-18T22:38:37Z",
-  "body": "e-tabungan v1.2.15\n\nIsi rilis:\n- Edit/hapus setoran: pada hari yang sama dengan hari input, wali kelas (kelasnya) dan bendahara dapat mengedit/menghapus setoran langsung berlaku.\n- Lewat hari, hanya bendahara yang dapat mengajukan perubahan/hapus setoran, dan berlaku sesudah disetujui kepala sekolah/Plt (penolakan wajib disertai catatan; pengaju tidak boleh memutuskan pengajuannya sendiri). Halaman Pengajuan Perubahan tersedia di web.\n- Penghapusan aman: penghapusan nasabah/transaksi dicatat dan diteruskan ke cermin SSO, sehingga data yang terhapus tidak hidup lagi saat sinkron.\n- Dua migrasi baru (tabel penanda hapus tabungan dan pengajuan perubahan setoran) berjalan otomatis saat pembaruan dipasang.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali supaya aktif penuh.\n\nRef: f51c1d3a7124b120c29526612f3a59bd32d53b9b\n",
+  "tag": "v1.2.16",
+  "name": "e-tabungan v1.2.16",
+  "published_at": "2026-12-19T00:57:13Z",
+  "body": "e-tabungan v1.2.16\n\nIsi rilis:\n- Seluruh aksi hapus/destruktif di web kini meminta konfirmasi yang menyebut nama dan nominal sebelum berjalan: tolak pengajuan penarikan, batalkan pengajuan penarikan, dan tolak pengajuan perubahan setoran. Nonaktifkan warga kini menyebut nama warga. Batal berarti tidak menjalankan aksi.\n- Hapus setoran tetap lewat halaman konfirmasi khusus (nama + nominal + alasan wajib).\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: 31038c5dd2302b7b342cf71a36d3053aa7a4edab\n",
   "asset": {
-    "name": "e-tabungan-v1.2.15.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.15/e-tabungan-v1.2.15.zip",
-    "size": 10277476
+    "name": "e-tabungan-v1.2.16.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.16/e-tabungan-v1.2.16.zip",
+    "size": 10277364
   }
 }
