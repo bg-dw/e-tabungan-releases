@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.20",
-  "name": "e-tabungan v1.2.20",
-  "published_at": "2026-12-20T15:05:52Z",
-  "body": "e-tabungan v1.2.20\n\nIsi rilis:\n- Bundel butir 3-4 setoran: bendahara rangkap wali kelas boleh menyetor siswa rombelnya (sebelumnya selalu ditolak 403), alasan penolakan kiriman spesifik menyebut sebab, pengirim belum tertaut dan nasabah belum ditarik dilewati tertunda bukan ditolak permanen.\n- Setoran minimal Rp50 ditegakkan di setoran tunggal, massal, dan edit; item massal kosong dilewati.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: b83f745a1d10c0c239fb86e9faf9599823e59ecc\n",
+  "tag": "v1.2.21",
+  "name": "e-tabungan v1.2.21",
+  "published_at": "2026-12-20T17:05:10Z",
+  "body": "e-tabungan v1.2.21\n\nIsi rilis:\n- Koreksi transaksi dari Padu sama persis koreksi web, ditegakkan server: transaksi penyeimbang merujuk asal, hari sama, pencatat/bendahara, guru hanya kelasnya, langsung berlaku tanpa persetujuan kepala sekolah/Plt, alasan wajib, saldo tidak boleh negatif.\n- Ubah/nonaktifkan/aktifkan warga umum dari Padu sama persis web (bendahara saja), ditegakkan server termasuk kiriman titipan; warga nonaktif memblokir transaksi baru, saldo+riwayat tetap.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: 2b2f90c53f99cd98a5569b78b7deaa17b3d3fecb\n",
   "asset": {
-    "name": "e-tabungan-v1.2.20.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.20/e-tabungan-v1.2.20.zip",
-    "size": 10288573
+    "name": "e-tabungan-v1.2.21.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.21/e-tabungan-v1.2.21.zip",
+    "size": 10296094
   }
 }
