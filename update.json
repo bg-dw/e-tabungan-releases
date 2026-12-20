@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.18",
-  "name": "e-tabungan v1.2.18",
-  "published_at": "2026-12-20T07:50:41Z",
-  "body": "e-tabungan v1.2.18\n\nIsi rilis:\n- Bundel pencocokan id: isi kelas rombel dicocokkan by sso_id lebih dulu (NISN cadangan), otorisasi wali kelas by id master, periode by id master SSO (sso_periode_id) + penjaga kiriman.\n- Identitas master GTK tidak didorong balik dari salinan lokal; kelas siswa di luar rombel master dibersihkan.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: 159fa11a44a9b17b943095c102f2330d4a4f47e7\n",
+  "tag": "v1.2.19",
+  "name": "e-tabungan v1.2.19",
+  "published_at": "2026-12-20T11:23:16Z",
+  "body": "e-tabungan v1.2.19\n\nIsi rilis:\n- Bundel butir 9 + retensi log aktivitas: nama siswa dipendekkan seperti Presensi Padu di daftar/tabel/laporan web (warga umum dan konfirmasi tetap nama lengkap), log aktivitas disimpan 7 hari dengan prune otomatis maks sekali sehari + model:prune harian.\n- user_agent tidak dicatat lagi, ip_address hanya login gagal, subject_type nama pendek, description maks 255 karakter, indeks tabel disederhanakan (migrasi jalan saat pasang).\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: dabc0d666b95b53b7ebc5d37659742eebf49f64d\n",
   "asset": {
-    "name": "e-tabungan-v1.2.18.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.18/e-tabungan-v1.2.18.zip",
-    "size": 10375414
+    "name": "e-tabungan-v1.2.19.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.19/e-tabungan-v1.2.19.zip",
+    "size": 10286007
   }
 }
