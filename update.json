@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.19",
-  "name": "e-tabungan v1.2.19",
-  "published_at": "2026-12-20T11:23:16Z",
-  "body": "e-tabungan v1.2.19\n\nIsi rilis:\n- Bundel butir 9 + retensi log aktivitas: nama siswa dipendekkan seperti Presensi Padu di daftar/tabel/laporan web (warga umum dan konfirmasi tetap nama lengkap), log aktivitas disimpan 7 hari dengan prune otomatis maks sekali sehari + model:prune harian.\n- user_agent tidak dicatat lagi, ip_address hanya login gagal, subject_type nama pendek, description maks 255 karakter, indeks tabel disederhanakan (migrasi jalan saat pasang).\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: dabc0d666b95b53b7ebc5d37659742eebf49f64d\n",
+  "tag": "v1.2.20",
+  "name": "e-tabungan v1.2.20",
+  "published_at": "2026-12-20T15:05:52Z",
+  "body": "e-tabungan v1.2.20\n\nIsi rilis:\n- Bundel butir 3-4 setoran: bendahara rangkap wali kelas boleh menyetor siswa rombelnya (sebelumnya selalu ditolak 403), alasan penolakan kiriman spesifik menyebut sebab, pengirim belum tertaut dan nasabah belum ditarik dilewati tertunda bukan ditolak permanen.\n- Setoran minimal Rp50 ditegakkan di setoran tunggal, massal, dan edit; item massal kosong dilewati.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: b83f745a1d10c0c239fb86e9faf9599823e59ecc\n",
   "asset": {
-    "name": "e-tabungan-v1.2.19.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.19/e-tabungan-v1.2.19.zip",
-    "size": 10286007
+    "name": "e-tabungan-v1.2.20.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.20/e-tabungan-v1.2.20.zip",
+    "size": 10288573
   }
 }
