@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.16",
-  "name": "e-tabungan v1.2.16",
-  "published_at": "2026-12-19T00:57:13Z",
-  "body": "e-tabungan v1.2.16\n\nIsi rilis:\n- Seluruh aksi hapus/destruktif di web kini meminta konfirmasi yang menyebut nama dan nominal sebelum berjalan: tolak pengajuan penarikan, batalkan pengajuan penarikan, dan tolak pengajuan perubahan setoran. Nonaktifkan warga kini menyebut nama warga. Batal berarti tidak menjalankan aksi.\n- Hapus setoran tetap lewat halaman konfirmasi khusus (nama + nominal + alasan wajib).\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: 31038c5dd2302b7b342cf71a36d3053aa7a4edab\n",
+  "tag": "v1.2.18",
+  "name": "e-tabungan v1.2.18",
+  "published_at": "2026-12-20T07:50:41Z",
+  "body": "e-tabungan v1.2.18\n\nIsi rilis:\n- Bundel pencocokan id: isi kelas rombel dicocokkan by sso_id lebih dulu (NISN cadangan), otorisasi wali kelas by id master, periode by id master SSO (sso_periode_id) + penjaga kiriman.\n- Identitas master GTK tidak didorong balik dari salinan lokal; kelas siswa di luar rombel master dibersihkan.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: 159fa11a44a9b17b943095c102f2330d4a4f47e7\n",
   "asset": {
-    "name": "e-tabungan-v1.2.16.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.16/e-tabungan-v1.2.16.zip",
-    "size": 10277364
+    "name": "e-tabungan-v1.2.18.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.18/e-tabungan-v1.2.18.zip",
+    "size": 10375414
   }
 }
