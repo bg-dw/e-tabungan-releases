@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.21",
-  "name": "e-tabungan v1.2.21",
-  "published_at": "2026-12-20T17:05:10Z",
-  "body": "e-tabungan v1.2.21\n\nIsi rilis:\n- Koreksi transaksi dari Padu sama persis koreksi web, ditegakkan server: transaksi penyeimbang merujuk asal, hari sama, pencatat/bendahara, guru hanya kelasnya, langsung berlaku tanpa persetujuan kepala sekolah/Plt, alasan wajib, saldo tidak boleh negatif.\n- Ubah/nonaktifkan/aktifkan warga umum dari Padu sama persis web (bendahara saja), ditegakkan server termasuk kiriman titipan; warga nonaktif memblokir transaksi baru, saldo+riwayat tetap.\n\nCatatan: pasang lewat Pembaruan seperti biasa, lalu Sinkron sekali.\n\nRef: 2b2f90c53f99cd98a5569b78b7deaa17b3d3fecb\n",
+  "tag": "v1.2.22",
+  "name": "e-tabungan v1.2.22",
+  "published_at": "2026-12-23T10:51:18Z",
+  "body": "e-tabungan v1.2.22\n\nIsi rilis:\n- Label kelas nama kelas–sub kelas (\"I-A\", atau \"I\" bila tanpa sub kelas) di seluruh tampilan dan input; dropdown kelas mengikuti label yang ada di database dan API Padu toleran nilai lama tanpa sub kelas.\n- Halaman login lebih clean: judul aplikasi di tengah dan teks info di bawah judul dihilangkan.\n\nSesudah pasang lewat Pembaruan, jalankan Sinkron sekali supaya label kelas terisi dari rombel SSO.\n\nRef: 6e1c2b8a5b41eaca0ab8ae42b042a7eb07cc7577\n",
   "asset": {
-    "name": "e-tabungan-v1.2.21.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.21/e-tabungan-v1.2.21.zip",
-    "size": 10296094
+    "name": "e-tabungan-v1.2.22.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.22/e-tabungan-v1.2.22.zip",
+    "size": 10299085
   }
 }
