@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.22",
-  "name": "e-tabungan v1.2.22",
-  "published_at": "2026-12-23T10:51:18Z",
-  "body": "e-tabungan v1.2.22\n\nIsi rilis:\n- Label kelas nama kelas–sub kelas (\"I-A\", atau \"I\" bila tanpa sub kelas) di seluruh tampilan dan input; dropdown kelas mengikuti label yang ada di database dan API Padu toleran nilai lama tanpa sub kelas.\n- Halaman login lebih clean: judul aplikasi di tengah dan teks info di bawah judul dihilangkan.\n\nSesudah pasang lewat Pembaruan, jalankan Sinkron sekali supaya label kelas terisi dari rombel SSO.\n\nRef: 6e1c2b8a5b41eaca0ab8ae42b042a7eb07cc7577\n",
+  "tag": "v1.2.23",
+  "name": "e-tabungan v1.2.23",
+  "published_at": "2026-12-24T01:20:45Z",
+  "body": "e-tabungan v1.2.23\n\nIsi rilis:\n- Retensi Log Aktivitas diperpanjang dari 7 hari menjadi 30 hari (menyamakan SSO): pembersihan otomatis (lazy prune saat log ditulis dan model:prune terjadwal) mengikuti batas 30 hari yang sama.\n- Retensi tombstone penghapusan tabungan tetap 180 hari, tidak berubah.\n\nTidak ada migrasi baru pada rilis ini.\n\nRef: 27b530b710fd747b5c6ee93cc8290e259ddd5249\n",
   "asset": {
-    "name": "e-tabungan-v1.2.22.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.22/e-tabungan-v1.2.22.zip",
-    "size": 10299085
+    "name": "e-tabungan-v1.2.23.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.23/e-tabungan-v1.2.23.zip",
+    "size": 10299175
   }
 }
