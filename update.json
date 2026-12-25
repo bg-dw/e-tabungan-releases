@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.23",
-  "name": "e-tabungan v1.2.23",
-  "published_at": "2026-12-24T01:20:45Z",
-  "body": "e-tabungan v1.2.23\n\nIsi rilis:\n- Retensi Log Aktivitas diperpanjang dari 7 hari menjadi 30 hari (menyamakan SSO): pembersihan otomatis (lazy prune saat log ditulis dan model:prune terjadwal) mengikuti batas 30 hari yang sama.\n- Retensi tombstone penghapusan tabungan tetap 180 hari, tidak berubah.\n\nTidak ada migrasi baru pada rilis ini.\n\nRef: 27b530b710fd747b5c6ee93cc8290e259ddd5249\n",
+  "tag": "v1.2.24",
+  "name": "e-tabungan v1.2.24",
+  "published_at": "2026-12-25T06:35:21Z",
+  "body": "e-tabungan v1.2.24\n\nIsi rilis:\n- Pemisahan periode pilihan C: data periode lama hanya-baca, kecuali bendahara yang diberi izin khusus dari SSO; admin hanya melihat data periode lama Tabungan. Pemilih periode lama (?periode_id=) + banner di transaksi, saldo siswa/warga, pengajuan, pengajuan perubahan, koreksi, dan laporan; tombol tulis disembunyikan bagi yang tidak berhak dan server menolak tulis periode lama (web maupun API, kode periode_lama_hanya_baca).\n- Izin bendahara periode lama ditarik saat Sinkron dari SSO; bila SSO tidak memberi izin/gagal, izin dikosongkan (fail-closed) tanpa menggagalkan sinkron. Sesudah pasang, lakukan Sinkron sekali agar izin dari SSO terisi.\n- Bendahara berizin pada periode lama: setoran/massal/pengajuan penarikan boleh, koreksi langsung beralasan bertanggal asal, edit/hapus setoran tetap lewat pengajuan persetujuan kepala sekolah/Plt. Kiriman HP periode lama dari bendahara berizin diterima; yang tidak berhak ditolak dengan alasan yang terlihat.\n- Docblock ringkas + clean code tanpa perubahan perilaku.\n\nAda migrasi baru: kolom izin_bendahara_periode_lama di users (dijalankan otomatis updater).\n\nRef: 3f54e57718ff8865b9abfcd4a3829adc49e0880c\n",
   "asset": {
-    "name": "e-tabungan-v1.2.23.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.23/e-tabungan-v1.2.23.zip",
-    "size": 10299175
+    "name": "e-tabungan-v1.2.24.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.24/e-tabungan-v1.2.24.zip",
+    "size": 10276952
   }
 }
