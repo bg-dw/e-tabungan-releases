@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.26",
-  "name": "e-tabungan v1.2.26",
-  "published_at": "2027-01-01T02:21:38Z",
-  "body": "e-tabungan v1.2.26\n\nIsi rilis (tampilan, 31 Des 2026 – 1 Jan 2027):\n- Unslop tampilan: aksen biru elektrik+glow+gradien diganti navy datar satu aksen, cahaya radial latar dan bayangan glow sidebar dibuang, label seksi sentence case, ikon Warga dibedakan dari Pengguna dan garis ikon diseragamkan, angka uang tabular rata kanan di dashboard/laporan/detail nasabah, momen saldo utama navy + tanda anyaman datar di sidebar/login/dashboard, kartu frosted radius seragam. Standar dipertahankan: card frosted/glass, navbar ikut tema, pastel, jarak vertikal satu tempat.\n- Button-to-progress semua tombol aksi: submit form mengubah tombolnya sendiri menjadi penunjuk progres (nonaktif, spinner + teks proses sesuai aksi, aria-busy, anti submit dobel); persen sungguhan hanya di Sinkron dan Pembaruan (polling tahap/unduh/pasang); gagal memulihkan tombol dengan pesan galat tetap tampil. Navigasi murni/Batal/Cetak/tema tidak jadi progres.\n- Perbaikan purge Tailwind: content kini memindai resources/js agar kelas spinner tombol proses (yang hanya ditambah JS) tidak terbuang dari CSS hasil build.\n\nHanya tampilan + mekanisme tombol; logika/route/field/hak/sinkron tidak berubah. Tidak ada migrasi baru.\n\nRef: 13fb569e5452760198f5cf200146e8df5a4d2ca8",
+  "tag": "v1.2.27",
+  "name": "e-tabungan v1.2.27",
+  "published_at": "2027-01-01T06:39:22Z",
+  "body": "e-tabungan v1.2.27\n\nIsi rilis (token mirror, 1 Jan 2027):\n- Halaman isian pertama token mirror: selama MIRROR_SSO_TOKEN atau MIRROR_SYNC_TOKEN kosong, semua halaman web diarahkan ke /token-mirror (tanpa login, dengan peringatan form disarankan hanya diisi admin dan jangan bagikan token). SSO_BASE_URL tampil baca-saja, kedua token wajib dan tersamar dengan tombol lihat.\n- Menu admin Token Sinkron: sesudah token terisi, pengelolaan pindah ke menu sidebar khusus admin (/admin/token-sinkron, non-admin 403 dan menu tidak tampil): status tersamar 4 karakter terakhir, uji koneksi, ganti token (field kosong tidak diubah).\n- Token layanan diuji sebelum disimpan lewat jalur tarikan master yang ada (401/403 ditolak dan tidak disimpan; SSO tak terjangkau boleh simpan dengan centang tanpa verifikasi + peringatan). Simpan .env atomik, baris lain utuh, log aktivitas tanpa nilai token.\n\nTidak ada migrasi baru.\n\nRef: db1f8764dd58cea0b8a95feb67e4438ed7aa0ae0",
   "asset": {
-    "name": "e-tabungan-v1.2.26.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.26/e-tabungan-v1.2.26.zip",
-    "size": 10321938
+    "name": "e-tabungan-v1.2.27.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.27/e-tabungan-v1.2.27.zip",
+    "size": 10333447
   }
 }
