@@ -1,11 +1,11 @@
 {
-  "tag": "v1.2.28",
-  "name": "e-tabungan v1.2.28",
-  "published_at": "2027-01-01T11:44:29Z",
-  "body": "e-tabungan v1.2.28\n\nIsi rilis (tema background gelombang + liquid glass, 1 Jan 2027):\n- Lapisan SVG gelombang vertikal statis di sisi kiri belakang konten dengan token warna bersama kelima aplikasi: mode terang dasar #f0f9ff ke #e0f2fe dengan lapisan #7dd3fc/#38bdf8/#0ea5e9, mode gelap dasar #04101f ke #020617 dengan lapisan #38bdf8/#0284c7/#075985/#0c2d4d. Opasitas lapisan diturunkan agar teks sidebar/konten tetap kontras.\n- Liquid glass untuk kartu (.glass/.card/.glass-soft/.stat, kecuali .stat-utama tetap brand solid) serta sidebar/top bar (.liquid-chrome), mode terang dan gelap; kartu mode terang tidak lagi putih solid.\n- Kepala tabel tembus cahaya menyatu kaca; cetak menyembunyikan gelombang dan mengembalikan kartu putih. Jarak vertikal antar blok tetap diatur satu tempat oleh pembungkus layout.\n- Hanya tampilan: logika, route, field, hak akses, dan sinkron tidak berubah.\n\nTidak ada migrasi baru.\n\nRef: 210ca4341632c643a19b06f4a64aef370d373e6c",
+  "tag": "v1.2.29",
+  "name": "e-tabungan v1.2.29",
+  "published_at": "2027-01-01T18:30:50Z",
+  "body": "e-tabungan v1.2.29\n\nIsi rilis (login offline akun sinkron + perbaikan audit, 2 Jan 2027):\n- Login offline dari data akun hasil sinkron SSO: sinkron akun menyimpan username, peran, status aktif, dan hash kata sandi admin/GTK (login online berhasil ikut memperbarui). Server SSO tidak terjangkau (galat jaringan/timeout/DNS atau 5xx) jatuh ke cek data sinkron dengan banner Mode offline; penolakan online 401/403/nonaktif/akses dicabut tidak jatuh offline dan menghapus penanda. GTK tanpa pivot E-Tabungan tidak bisa masuk offline berperan jabatan (fail-closed), token tidak ter-flash ke session, throttle login offline per akun+IP.\n- Perbaikan parah audit: nilai name/value tombol pengirim tidak hilang oleh button-to-progress (hidden cadangan sebelum tombol nonaktif; form fetch Sinkron/Pembaruan mengumpulkan FormData termasuk submitter sebelum progres; anti submit dobel tetap), dan halaman isian token tanpa login hanya dari loopback/LAN sekolah (publik 403).\n- Perbaikan sedang audit: token sinkron diuji sebelum simpan lewat endpoint master X-Mirror-Token (ditolak tidak disimpan); hash argon2 dan hash rusak login offline tidak lagi HTTP 500 dan tetap kena throttle; siswa yang dinonaktifkan di SSO kehilangan penanda offline; kontras liquid glass gelap mencapai WCAG AA pada kasus terburuk tumpukan gelombang; cetak mode gelap dipaksa terang.\n- Perbaikan ringan audit: pesan gagal login offline seragam (anti enumerasi akun), HTTP 429 dan galat TLS bukan offline, banner offline hilang sesudah sinkron berhasil, token pendek disamarkan seluruhnya.\n\nAda migrasi baru (dijalankan otomatis updater): kolom offline_* pada users untuk data akun login offline.\n\nRef: 9741e06c6ec0794e532a88c8c8713d0ecff1c1f8\n",
   "asset": {
-    "name": "e-tabungan-v1.2.28.zip",
-    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.28/e-tabungan-v1.2.28.zip",
-    "size": 9936640
+    "name": "e-tabungan-v1.2.29.zip",
+    "url": "https://github.com/bg-dw/e-tabungan-releases/releases/download/v1.2.29/e-tabungan-v1.2.29.zip",
+    "size": 10346025
   }
 }
